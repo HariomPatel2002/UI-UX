@@ -1,6 +1,5 @@
-import './App.css'
 import Layout from './Layout';
-import Contact from './components/Contact';
+import Recognition from './components/Recognition';
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 function App() {
   return (
@@ -8,8 +7,8 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Layout />}>
+          <Route index element={<Recognition />} />
           <Route path="about" element={<h1>About Page</h1>} />
-          <Route path="contact" element={<Contact />} />
         </Route>
       </Routes>
     </BrowserRouter>

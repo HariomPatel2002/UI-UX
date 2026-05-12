@@ -33,6 +33,10 @@
     font-weight: 400;
     margin-left: auto;
     transition: all 0.3s;
+    width: 145px;
+    height: 40px;
+    border-radius: 91px;
+    opacity: 1;
 }
 
 .contact:hover {
